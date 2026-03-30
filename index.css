@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300 font-sans;
+  }
+  .dark body {
+    @apply bg-slate-950 text-slate-50;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.08)];
+  }
+  
+  .dark .glass {
+    @apply bg-slate-900/60 backdrop-blur-xl border border-slate-700/50 shadow-[0_8px_32px_rgba(0,0,0,0.3)];
+  }
+  
+  .neumorph {
+    @apply bg-slate-50 shadow-[8px_8px_16px_#d1d5db,-8px_-8px_16px_#ffffff] rounded-2xl;
+  }
+
+  .dark .neumorph {
+    @apply bg-slate-900 shadow-[8px_8px_16px_#0b0f19,-8px_-8px_16px_#1e293b] rounded-2xl border border-slate-800;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600;
+  }
+
+  .dark .text-gradient {
+    @apply from-blue-400 to-purple-400;
+  }
+}
